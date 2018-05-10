@@ -199,7 +199,6 @@ public class RLEConvert {
                 String tag;
 
                 // RULE STILL UNUSED IN THIS PROJECT
-                @SuppressWarnings("unused")
                 String rule;
 
                 if (headerMatcher.group(4) != null) {
